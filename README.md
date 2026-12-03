@@ -33,8 +33,7 @@
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=Saravanabhavan-s&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&text_color=8b949e&icon_color=3fb950&title_color=3fb950&hide=contribs" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saravanabhavan-s&layout=compact&hide_border=true&hide_title=true&bg_color=00000000&text_color=8b949e&langs_count=6" />
+<img src="https://raw.githubusercontent.com/Saravanabhavan-s/Saravanabhavan-s/output/stats.svg" width="100%" alt="GitHub stats" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saravanabhavan-s/Saravanabhavan-s/output/github-snake-dark.svg" />
