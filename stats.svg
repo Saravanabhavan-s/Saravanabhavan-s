@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="190" viewBox="0 0 820 190" font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
+<style>.k{fill:#8b949e;font-size:13px}.v{fill:#e6edf3;font-size:15px;font-weight:600}.h{fill:#3fb950;font-size:13px}.f{opacity:0;animation:in .5s ease forwards}@keyframes in{to{opacity:1}}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}.bar{transform-origin:left;animation:grow 1s ease forwards}</style>
+<rect x="1" y="1" width="818" height="188" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="28" y="34" class="h">$ git stats --summary</text>
+<text x="440" y="34" class="h">$ git langs --top</text>
+<g class="f" style="animation-delay:0.00s"><text x="28" y="66" class="k">contributions / yr</text><text x="380" y="66" class="v" text-anchor="end">156</text></g>
+<g class="f" style="animation-delay:0.15s"><text x="28" y="90" class="k">commits / yr</text><text x="380" y="90" class="v" text-anchor="end">144</text></g>
+<g class="f" style="animation-delay:0.30s"><text x="28" y="114" class="k">pull requests / yr</text><text x="380" y="114" class="v" text-anchor="end">0</text></g>
+<g class="f" style="animation-delay:0.45s"><text x="28" y="138" class="k">public repos</text><text x="380" y="138" class="v" text-anchor="end">14</text></g>
+<g class="f" style="animation-delay:0.60s"><text x="28" y="162" class="k">stars earned</text><text x="380" y="162" class="v" text-anchor="end">1</text></g>
+<rect x="440" y="54" width="352" height="8" rx="4" fill="#21262d"/>
+<g class="bar"><clipPath id="r"><rect x="440" y="54" width="352" height="8" rx="4"/></clipPath><g clip-path="url(#r)">
+<rect x="440.0" y="54" width="206.8" height="8" fill="#3572A5"/>
+<rect x="646.3" y="54" width="86.6" height="8" fill="#f1e05a"/>
+<rect x="732.3" y="54" width="34.9" height="8" fill="#3178c6"/>
+<rect x="766.7" y="54" width="25.3" height="8" fill="#663399"/>
+<rect x="791.5" y="54" width="1.0" height="8" fill="#012456"/>
+</g></g>
+<g class="f" style="animation-delay:0.40s"><circle cx="445" cy="88" r="5" fill="#3572A5"/><text x="458" y="92" class="k">Python</text><text x="792" y="92" class="v" font-size="13" text-anchor="end">58.6%</text></g>
+<g class="f" style="animation-delay:0.52s"><circle cx="445" cy="108" r="5" fill="#f1e05a"/><text x="458" y="112" class="k">JavaScript</text><text x="792" y="112" class="v" font-size="13" text-anchor="end">24.4%</text></g>
+<g class="f" style="animation-delay:0.64s"><circle cx="445" cy="128" r="5" fill="#3178c6"/><text x="458" y="132" class="k">TypeScript</text><text x="792" y="132" class="v" font-size="13" text-anchor="end">9.8%</text></g>
+<g class="f" style="animation-delay:0.76s"><circle cx="445" cy="148" r="5" fill="#663399"/><text x="458" y="152" class="k">CSS</text><text x="792" y="152" class="v" font-size="13" text-anchor="end">7.0%</text></g>
+<g class="f" style="animation-delay:0.88s"><circle cx="445" cy="168" r="5" fill="#012456"/><text x="458" y="172" class="k">PowerShell</text><text x="792" y="172" class="v" font-size="13" text-anchor="end">0.2%</text></g>
+</svg>
