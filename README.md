@@ -35,10 +35,7 @@
 
 <img src="https://raw.githubusercontent.com/Saravanabhavan-s/Saravanabhavan-s/output/stats.svg" width="100%" alt="GitHub stats" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saravanabhavan-s/Saravanabhavan-s/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Saravanabhavan-s/Saravanabhavan-s/output/github-snake.svg" alt="contribution snake" />
-</picture>
+<img src="./pipeline.svg" width="100%" alt="idea, prompt, review, ship pipeline" />
 
 </div>
 
